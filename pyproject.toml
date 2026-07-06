@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "six-seven"
+version = "0.1.0"
+description = "A simple Python package to display 67"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [
+    {name = "Alexus817", email = "bakoff@rambler.ru"}
+]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+]
+keywords = ["67", "six-seven", "print"]
+requires-python = ">=3.8"
+
+[project.urls]
+Homepage = "https://github.com/alexus817/six-seven"
+Repository = "https://github.com/alexus817/six-seven.git"
+Issues = "https://github.com/alexus817/six-seven/issues"
+
+[project.scripts]
+six-seven = "six_seven:print_six_seven"
+
+[tool.setuptools.packages.find]
+include = ["six_seven*"]
